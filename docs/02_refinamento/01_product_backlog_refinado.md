@@ -1,5 +1,3 @@
-<<<<<<< HEAD
-
 # PRODUCT BACKLOG
 
 ## 1. Product Backlog Itens
