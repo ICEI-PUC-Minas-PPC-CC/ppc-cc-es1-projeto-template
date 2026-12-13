@@ -23,7 +23,7 @@ Informe os nomes dos integrantes do grupo deste projeto:
 
 O desenvolvimento estrutura-se em etapas interdependentes, o que garante a rastreabilidade desde a concepção até a entrega contínua.
 
-### 1. Etapa 1: Concepção do Produto
+### Etapa 1: Concepção do Produto
 
 Foco na fase de Descoberta (Discovery) para a elaboração da versão inicial do backlog do produto.
 
@@ -32,8 +32,25 @@ Foco na fase de Descoberta (Discovery) para a elaboração da versão inicial do
 - [`/docs/01_descoberta/01_visao_do_produto.md`](./docs/01_descoberta/01_visao_do_produto.md)
 - [`/docs/01_descoberta/02_personas.md`](./docs/01_descoberta/02_personas.md)
 - [`/docs/01_descoberta/03_product_backlog.md`](./docs/01_descoberta/03_product_backlog.md)
-- [`/docs/01_descoberta/04_product_backlog_refinado.md`](./docs/01_descoberta/04_product_backlog_refinado.md)
 - [`/docs/01_descoberta/99_video_etapa_1.md`](./docs/01_descoberta/99_video_etapa_1.md)
+
+### Etapa 2: Refinamento do Product Backlog
+
+Foco desta é a continuação do refinamento do product backlog
+
+#### Artefatos:
+
+- [`/docs/02_refinamento/01_product_backlog_refinado.md`](./docs/02_refinamento/01_product_backlog_refinado.md)
+- [`/docs/02_refinamento/99_video_etapa_2.md`](./docs/02_refinamento/99_video_etapa_2.md)
+
+### Etapa 3: Análise de Sistemas
+
+Foco na análise de sistemas
+
+#### Artefatos:
+
+- [`/docs/03_analise/01_diagrama_de_classes_de_dominio.md`](./docs/03_analise/01_diagrama_de_classes_de_dominio.md)
+- [`/docs/03_analise/99_video_etapa_3.md`](./docs/03_analise/99_video_etapa_3.md)
 
 ## 📄 Licença
 
